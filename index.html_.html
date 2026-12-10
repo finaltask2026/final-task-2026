@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحتي البحثية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>اكتب عنوان البحث الخاص بك هنا</h1>
+        <p style="text-align: center;">إعداد الطالب: اكتب اسمك هنا</p>
+    </header>
+
+    <div class="card btn-group">
+        <button onclick="showWelcome()">اضغط للترحيب 👋</button>
+        <button onclick="toggleTheme()">تغيير لون الخلفية 🌓</button>
+        <button onclick="toggleSection()">إظهار / إخفاء المراجع 👁️</button>
+        <div id="welcome-msg"></div>
+    </div>
+
+    <section class="card">
+        <h2>مقدمة البحث</h2>
+        <p>اكتب هنا نص المقدمة وفقرات البحث الخاص بك من التكليف السابق...</p>
+    </section>
+
+    <section class="card">
+        <h2>موضوع البحث</h2>
+        <p>اكتب هنا باقي تفاصيل البحث أو أضف جداول وصوراً إذا كنت تستخدمها...</p>
+    </section>
+
+    <section class="card" id="references-section">
+        <h2>المراجع والمصادر</h2>
+        <p>اكتب هنا قائمة المصادر والمراجع التي اعتمدت عليها في البحث.</p>
+    </section>
+</div>
+
+<script>
+    function showWelcome() {
+        const msgBox = document.getElementById("welcome-msg");
+        msgBox.innerText = "أهلاً بك في صفحتي البحثية! أتمنى لك قراءة ممتعة ومفيدة.";
+        alert("مرحباً بك في موقعي البحثي!");
+    }
+
+    function toggleTheme() {
+        document.body.classList.toggle("dark-mode");
+    }
+
+    function toggleSection() {
+        const section = document.getElementById("references-section");
+        if (section.style.display === "none") {
+            section.style.display = "block";
+        } else {
+            section.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
